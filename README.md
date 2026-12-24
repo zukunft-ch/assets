@@ -1,17 +1,17 @@
-<p align="center"><img src="favicons/favicon.svg" width="120" alt=""></p>
+<p align="center">
+  <a href="https://die-zukunft.ch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="Die Marke von Die Zukunft als Dateien" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
-# Die Zukunft — Brand Assets
+Quelldateien und Generatoren für das Icon, die Favicons, die App-Icons sowie die Open-Graph- und GitHub-Bilder von [Die Zukunft](https://die-zukunft.ch). Die technische Anleitung ist auf Englisch.
 
-Source files and generators for the party's icon, favicons, app icons, Open Graph
-images and GitHub images.
-
-- **Icon:** "Würfelkreuz, klar", a 3D Swiss cross of seven cubes, drawn with
-  hidden-line removal so it stays legible down to 16 px.
-- **Wordmark:** `die zukunft.` / `le futur.` / `il futuro.` / `the future.` in Clash Display 700,
-  lowercase, gradient including the full stop.
-- **Palette "Alpenglühen":** rose `#f43f5e` → magenta `#c026d3` → violet `#6d28d9` →
-  indigo `#4338ca` (dark-mode tints `#fb7185` `#e879f9` `#a78bfa` `#818cf8`), on a
-  ceramic ground `#eef0ec` with charcoal ink `#121517`.
+- **Icon:** «Würfelkreuz, klar», ein Schweizerkreuz in 3D aus sieben Würfeln, ohne verdeckte Linien gezeichnet und deshalb bis 16 px lesbar.
+- **Wortmarke:** `die zukunft.` / `le futur.` / `il futuro.` / `the future.` in Clash Display 700, klein geschrieben, der Verlauf schliesst den Punkt ein.
+- **Palette «Alpenglühen»:** Rosé `#f43f5e` → Magenta `#c026d3` → Violett `#6d28d9` → Indigo `#4338ca` (im dunklen Modus `#fb7185` `#e879f9` `#a78bfa` `#818cf8`), auf keramikfarbenem Grund `#eef0ec` mit anthrazitfarbener Schrift `#121517`.
 
 ## Layout
 
